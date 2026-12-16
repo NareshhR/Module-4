@@ -29,3 +29,4 @@ obj.mech(radius)
 ## Output
 ![alt text](circle_area.png)
 ## Result
+Thus, the Python program to calculate the area of a circle using classes and objects was executed successfully and the output was verified.
